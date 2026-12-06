@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#09030a">
+    <title>A Letter for You</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <div class="ambient-effects" id="ambient-effects" aria-hidden="true"></div>
+
+    <main class="page">
+        <section class="experience" aria-label="A letter for you">
+
+            <div class="letter-container">
+                <p class="eyebrow">A LITTLE NOTE FOR YOU</p>
+                <h1 class="page-title">Sa lahat ng bersyon at sitwasyon<span>.</span></h1>
+                <div id="initial-view">
+                    <button id="message-button" type="button" aria-label="Open letter">
+                        <span class="envelope">
+                            <span class="envelope-back"></span>
+                            <span class="envelope-letter">
+                                <span class="envelope-letter-text">♡</span>
+                            </span>
+                            <span class="envelope-flap"></span>
+                            <span class="envelope-front"></span>
+                            <span class="wax-seal">♡</span>
+                        </span>
+                    </button>
+                    <p class="open-cue">Tap to open <span aria-hidden="true">↗</span></p>
+                </div>
+
+                <div id="letter-view">
+                    <div class="paper-sheet" id="paper-sheet">
+                        <p class="letter-message" id="typewriter-text"></p>
+                        <span class="cursor" id="cursor"></span>
+                        <p class="signature" id="signature">I Love You ♡</p>
+                        <audio id="letter-song" preload="none">
+                            <source src="Screen_Recording_20261206_212251_YouTube.mp4">
+                        </audio>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rose-stage">
+                <div class="rose-circle"></div>
+                <img
+                    src="images/rose.png"
+                    alt="A beautiful glowing red rose"
+                    class="rose-image"
+                    id="rose-image"
+                >
+            </div>
+
+        </section>
+    </main>
+
+    <script src="js/rose.js" defer></script>
+</body>
+</html>
